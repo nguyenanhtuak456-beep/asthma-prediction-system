@@ -1,9 +1,9 @@
 model,class,precision,recall,f1,support
-catboost,0,1.0,1.0,1.0,98
-catboost,1,1.0,0.9971,0.9986,697
-catboost,2,0.9231,1.0,0.96,24
+catboost,0,0.9949,0.9655,0.98,203
+catboost,1,0.9871,0.9989,0.9929,916
+catboost,2,1.0,0.6667,0.8,15
 catboost,3,0.0,,,0
-baseline_giu_nguyen,0,0.94,0.9592,0.9495,98
-baseline_giu_nguyen,1,0.9942,0.9828,0.9885,697
-baseline_giu_nguyen,2,0.8,1.0,0.8889,24
+baseline_giu_nguyen,0,0.9849,0.9655,0.9751,203
+baseline_giu_nguyen,1,0.987,0.9967,0.9919,916
+baseline_giu_nguyen,2,1.0,0.6667,0.8,15
 baseline_giu_nguyen,3,0.0,,,0
